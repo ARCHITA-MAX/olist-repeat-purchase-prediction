@@ -1,0 +1,22 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Raw + large derived data -- regenerate with src/download_data.py and
+# src/prepare_data.py, don't commit (keeps the repo lean)
+data/olist_*.csv
+data/product_category_name_translation.csv
+data/repeat_purchase_dataset.csv
+data/test_predictions.csv
+
+# Keep the trained model and result image though -- small, and useful
+# for anyone cloning to try the backend immediately without retraining
+!data/best_model.joblib
+!data/results_overview.png
+
+frontend/node_modules/
+frontend/.next/
+frontend/.env.local
+
+.DS_Store
